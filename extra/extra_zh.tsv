@@ -1,0 +1,658 @@
+% CPU	% CPU
+% Memory	% 内存
+(optional)	（可选）
+A pre-allocated disk can have better performance, but takes up the full disk space at all times.	预分配磁盘可以获得更好的性能，但会始终占用全部磁盘空间。
+About VMware Fusion	关于 VMware Fusion
+Accelerate 3D Graphics	加速 3D 图形
+Add	添加
+Add Device…	添加设备…
+Add Folder	添加文件夹
+Add a key mapping	添加按键映射
+Add a scan path	添加扫描路径
+Add a shared folder	添加共享文件夹
+Add items to the applications menu:	添加到“应用程序”菜单的项目：
+Add keyboard and mouse profiles	添加键盘和鼠标配置
+Add or remove keyboard and mouse profiles.	添加或移除键盘和鼠标配置。
+Add virtual machines and folders	添加虚拟机和文件夹
+Add…	添加…
+Administrator	管理员
+Advanced options	高级选项
+Agree	同意
+All View Modes	所有视图模式
+All printers installed on the Mac will be automatically added to the virtual machine.	Mac 上安装的所有打印机都将自动添加到虚拟机。
+All the files (.vmdk, .vmx, etc.) for this virtual machine \nwill be encrypted.	此虚拟机的所有文件（.vmdk、.vmx 等）\n都将被加密。
+All the files (.vmdk, .vmx, etc.) for this virtual machine will be encrypted.	此虚拟机的所有文件（.vmdk、.vmx 等）都将被加密。
+Allow a different default printer	允许使用其他默认打印机
+Allow a single button mouse to send a right click and middle click. To change the shortcut, double-click the shortcut and hold down the new keys.	允许单键鼠标发送右键和中键单击。要更改快捷键，请双击该快捷键并按住新的按键。
+Allow virtual machines on this network to connect to external networks (using NAT)	允许此网络上的虚拟机连接外部网络（使用 NAT）
+Alt	Option 键
+Always	始终
+Always Use High Performance Graphics (Shorter Battery Life)	始终使用高性能图形（缩短电池续航）
+Always optimize mouse for games	始终为游戏优化鼠标
+Always send the following shortcuts to Fusion instead of the virtual machine.	始终将以下快捷键发送给 Fusion，而不是虚拟机。
+Any unsaved information in the suspended virtual machine will not be imported. To save any unsaved information, press Cancel, shut down the virtual machine and try again. Press Import Anyway to import the suspended virtual machine.	挂起虚拟机中任何未保存的信息都不会被导入。要保存未保存的信息，请点按“取消”，关闭虚拟机后重试。点按“仍然导入”可导入已挂起的虚拟机。
+Appearance:	外观：
+Apply	应用
+Apply to All	全部应用
+Auto	自动
+Auto-Generated	自动生成
+Auto-detect mouse for games	为游戏自动检测鼠标
+AutoProtect Settings	自动保护设置
+AutoProtect keeps:\n• Hourly snapshots for the last 4 hours\n• Daily snapshots for the last 3 days\n• Weekly snapshots for the last 3 weeks\n\nThe oldest snapshots are deleted when the maximum number of snaphsots is reached.	自动保护保留：\n• 最近 4 小时的每小时快照\n• 最近 3 天的每日快照\n• 最近 3 周的每周快照\n\n达到快照数量上限时，将删除最旧的快照。
+Automatically adjust user interface size in the virtual machine	自动调整虚拟机中用户界面的大小
+Automatically check for updates	自动检查更新
+Automatically save the state of the virtual machine at intervals.	定期自动保存虚拟机状态。
+Autoprotect Snapshot Frequency	自动保护快照频率
+Available Desktops	可用桌面
+Available Options	可用选项
+Back	返回
+Bandwidth:	带宽：
+Battery life:	电池续航：
+Best	最佳
+Better	较好
+Bring All to Front	将全部置于顶层
+Bus type:	总线类型：
+Buy	购买
+Buy a License Key	购买许可证密钥
+Buy one online using your web browser.	通过网页浏览器在线购买。
+CPU	CPU
+CPU: %{value1}@	CPU：%{value1}@
+CPU: %{value1}@ / %{value2}@	CPU：%{value1}@ / %{value2}@
+Calculating Time Remaining…	正在计算剩余时间…
+Cancel	取消
+Capacity	容量
+Capacity:	容量：
+Center the virtual machine in the screen	使虚拟机在屏幕中居中
+Change Password…	更改密码…
+Change this option if you have trouble with mouse motion in some applications.	如果某些应用程序中的鼠标移动有问题，请更改此选项。
+Check	检查
+Check for Updates…	检查更新…
+Checking disk information…	正在检查磁盘信息…
+Choose File...	选取文件…
+Choose a device to add:	选择要添加的设备：
+Choose a different destination and try to import again.	选择其他目标位置并重新尝试导入。
+Choose a different destination filename.	选择其他目标文件名。
+Choose a different volume or remove some files and try again.	选择其他宗卷或删除一些文件后重试。
+Choose a profile to control how keyboard and mouse events are interpreted by your virtual machine. Profiles may be shared with multiple virtual machines.	选择配置以控制虚拟机如何解释键盘和鼠标事件。配置可由多个虚拟机共享。
+Choose a virtual disk option:	选择虚拟磁盘选项：
+Choose an operating system installation disc or image:	选择操作系统安装光盘或映像：
+Choose the level of integration:	选择集成级别：
+Choose virtual disk...	选取虚拟磁盘…
+Choose...	选取…
+Choose…	选取…
+Clean Up Recommended	建议清理
+Clean Up Virtual Machine	清理虚拟机
+Clean up disks after shutting down virtual machine	关闭虚拟机后清理磁盘
+Clear	清除
+Clear Menu	清除菜单
+Clear Recent Applications	清除最近使用的应用程序
+Clear Recent Items	清除最近使用的项目
+Click here to add notes	点按此处添加备注
+Click on "+" to configure default applications	点按“+”以配置默认应用程序
+Close	关闭
+Close the Parallels application and retry the import process.	关闭 Parallels 应用程序并重试导入。
+Close the virtual machine or choose a different destination.	关闭虚拟机或选择其他目标位置。
+Collect Support Information	收集支持信息
+Community Forums...	社区论坛…
+Compatibility	兼容性
+Compatible Products:	兼容产品：
+Configuration File:	配置文件：
+Configure SSH…	配置 SSH…
+Configure the settings for automatically taking snapshots for this virtual machine.	配置此虚拟机自动拍摄快照的设置。
+Confirm Password:	确认密码：
+Confirm before closing	关闭前确认
+Congratulations. Your PC was successfully migrated to your Mac.\n\nYou may need to reactivate your Windows operating system when you power on your virtual machine.	恭喜，您的 PC 已成功迁移到 Mac。\n\n开机时可能需要重新激活 Windows 操作系统。
+Connect Network Adapter	连接网络适配器
+Connect Sound Card	连接声卡
+Connect the host Mac to this network	将主机 Mac 连接到此网络
+Connect to SSH…	连接到 SSH…
+Connect to Server…	连接到服务器…
+Connect to another server…	连接到其他服务器…
+Continue	继续
+Continue to import those referenced network files	继续导入这些引用的网络文件
+Control	Control 键
+Copy	拷贝
+Copying the virtual hard disk ensures that there are no conflicts between this virtual machine and any other virtual machine that might be using the virtual hard disk.  It can however consume a large amount of space on your hard disk.	拷贝虚拟硬盘可确保此虚拟机与使用同一虚拟硬盘的其他虚拟机之间不会发生冲突，但可能会占用大量磁盘空间。
+Could not delete existing file.	无法删除现有文件。
+Could not locate drivers.	找不到驱动程序。
+Create Full Clone…	创建完整克隆…
+Create Linked Clone…	创建链接克隆…
+Create a Boot Camp virtual machine	创建 Boot Camp 虚拟机
+Create a new virtual disk	创建新虚拟磁盘
+Create a new virtual machine	创建新虚拟机
+Created on	创建于
+Created on:	创建于：
+Creation date is unknown	创建日期未知
+Custom	自定义
+Customers with an active support contract should follow the standard process for enterprise support. Alternatively, users can join our Community Forums to connect with peers and explore potential solutions.	拥有有效支持合同的客户应遵循企业支持的标准流程。也可以加入社区论坛与其他用户交流并寻找解决方案。
+Customize Settings	自定设置
+Customize Toolbar…	自定工具栏…
+Customize how your virtual machine maps the Command (⌘) key to the Windows key.	自定虚拟机将 Command (⌘) 键映射为 Windows 键的方式。
+Cut	剪切
+DHCP Settings...	DHCP 设置…
+Dark	深色
+Datastore	数据存储
+Datastores	数据存储
+Days Left	剩余天数
+Days left	剩余天数
+Debian Linux	Debian Linux
+Decline	拒绝
+Default printer for this virtual machine:	此虚拟机的默认打印机：
+Delete	删除
+Delete a key mapping	删除按键映射
+Delete the selected snapshots.	删除所选快照。
+Description	描述
+Description:	描述：
+Desktop	桌面
+Destination path is missing.	缺少目标路径。
+Direct via Ethernet	通过以太网直连
+Disconnect	断开连接
+Disk size:	磁盘大小：
+Disk:	磁盘：
+Do not use a network connection	不使用网络连接
+Documents	文稿
+Don't Replace	不替换
+Don't Use High Performance Graphics (Longer Battery Life)	不使用高性能图形（延长电池续航）
+Done	完成
+Download Tools	下载工具
+Download from Server…	从服务器下载…
+Downloading...	正在下载…
+Downloads	下载
+Drag your ISO file here to start installing	将 ISO 文件拖到此处开始安装
+Duplicate Profile	复制配置
+Edit	编辑
+Edit Profile...	编辑配置…
+Edit Profiles...	编辑配置…
+Either Command Key	任一 Command 键
+Enable All Hints	启用所有提示
+Enable AutoProtect	启用自动保护
+Enable Copy and Paste	启用拷贝与粘贴
+Enable Drag and Drop	启用拖放
+Enable Echo Cancellation	启用回声消除
+Enable IPv6	启用 IPv6
+Enable Key Mappings	启用按键映射
+Enable Language Specific Key Mappings	启用特定语言的按键映射
+Enable Mac OS Host Keyboard Shortcuts	启用 Mac 主机键盘快捷键
+Enable Shared Folders	启用共享文件夹
+Enable per-virtual machine keyboard shortcuts	启用每台虚拟机的键盘快捷键
+Enabled	已启用
+Encryption Text	加密文本
+Enter Maintenance Mode	进入维护模式
+Enter the Administrator user name and password for your PC.	输入 PC 的管理员用户名和密码。
+Enter the encryption password	输入加密密码
+Enter the hostname or IP address of your PC and click Continue.	输入 PC 的主机名或 IP 地址，然后点按“继续”。
+Error Text «DO NOT LOCALIZE»	Error Text «DO NOT LOCALIZE»
+Evaluation	评估版
+Exit Maintenance Mode	退出维护模式
+Export to OVF…	导出为 OVF…
+Faster\nRequires cable and router	较快\n需要网线和路由器
+Fastest\nRequires cable	最快\n需要网线
+Fedora Linux	Fedora Linux
+File	文件
+Find Virtual Machines	查找虚拟机
+Folder	文件夹
+Folders	文件夹
+For Windows key, use:	Windows 键使用：
+For a Windows 10 PC, the "SMB 1.0/CIFS Client" checkbox in "Turn Windows features on or off" must be checked.	对于 Windows 10 PC，必须勾选“启用或关闭 Windows 功能”中的“SMB 1.0/CIFS 客户端”。
+Free Space	可用空间
+FreeBSD 4.x	FreeBSD 4.x
+FreeBSD 5.x	FreeBSD 5.x
+FreeBSD 6.x	FreeBSD 6.x
+Frequently Asked Questions...	常见问题…
+From:	发件人：
+Full	完整
+Full Screen	全屏幕
+Full Screen Minibar	全屏幕迷你栏
+Full Screen:	全屏幕：
+Full Screen: 	全屏幕：
+Full name:	全名：
+Fusion Command	Fusion 命令
+Fusion Player users are also welcome to participate in the VMware Technology Network Community Forums where thousands of like-users ask questions and help each other find solutions together.	也欢迎 Fusion Player 用户参与 VMware 技术网络社区论坛，与成千上万的同好交流提问、互助解决。
+Fusion Shortcuts	Fusion 快捷键
+GB	GB
+Gaming:	游戏：
+Generate	生成
+Get Info…	获取信息…
+Get Support	获取支持
+Get a license for Pro Commercial Use.	获取专业版商业用途许可证。
+Getting Started	入门
+Go Back	返回
+Go To Support…	前往支持…
+Good	良好
+Guest OS	客户机操作系统
+Guest OS:	客户机操作系统：
+Hard Disks	硬盘
+Hardware Compatibility:	硬件兼容性：
+Help	帮助
+Hide Menu Bar in Full Screen	全屏幕时隐藏菜单栏
+Hide Others	隐藏其他
+Hide VMware Fusion	隐藏 VMware Fusion
+Host	主机
+Host Port	主机端口
+Host port:	主机端口：
+Hosts and Clusters	主机和群集
+I have a license key for VMware Fusion %{value1}@.	我有 VMware Fusion %{value1}@ 的许可证密钥。
+I have a license key for VMware Fusion {version}.	我有 VMware Fusion {version} 的许可证密钥。
+IDE	IDE
+IP:	IP：
+IPv6 Prefix:	IPv6 前缀：
+If another virtual machine is using the disk, it must be powered off first.	如果其他虚拟机正在使用此磁盘，必须先将其关机。
+If the kernel extension still can not be loaded, for more related contents	如果内核扩展仍无法加载，更多相关内容请参阅
+Import your Boot Camp volume	导入 Boot Camp 宗卷
+Importing...	正在导入…
+Import…	导入…
+In order to perform the migration, this Mac must be able to access your Windows PC over a network connection. You can do this in one of three ways:	要执行迁移，此 Mac 必须能够通过网络连接访问您的 Windows PC。可通过以下三种方式之一实现：
+Includes ⌘-Tab, Mission Control, Dashboard, etc.	包括 ⌘-Tab、调度中心、仪表板等。
+Incoming Transition	传入转换
+Input Device:	输入设备：
+Install from Disk or Image	从磁盘或映像安装
+Install from disc or image	从光盘或映像安装
+Insufficient disk space.	磁盘空间不足。
+Insufficient permissions to import the Boot Camp partition.	权限不足，无法导入 Boot Camp 分区。
+Insufficient permissions to import this virtual machine.	权限不足，无法导入此虚拟机。
+Interface:	接口：
+Item	项目
+Item 1	项目 1
+Item 2	项目 2
+Item 3	项目 3
+Join the VMware Customer Experience Improvement Program	加入 VMware 客户体验改进计划
+Join the VMware Customer Experience Improvement Program.	加入 VMware 客户体验改进计划。
+Kbps:	Kbps：
+Keep Snapshot	保留快照
+Kernel Extensions	内核扩展
+Key Mappings	按键映射
+Keyboard & Mouse Profile:	键盘与鼠标配置：
+Label:	标签：
+Language Specific:	特定语言：
+Language:	语言：
+Last requested power-on:	上次请求开机：
+Latency (ms):	延迟（毫秒）：
+Launch the virtual machine and shut it down by entering the following command in cmd.exe:'shutdown /s /t 0'.	启动虚拟机，并在 cmd.exe 中输入以下命令将其关机：'shutdown /s /t 0'。
+Learn More	了解更多
+Learning Center	学习中心
+Leaving this field empty will auto-generate an address when the changes are applied.	留空此字段，应用更改时将自动生成地址。
+Left Command Key	左 Command 键
+Legacy BIOS	传统 BIOS
+License is expired or missing.	许可证已过期或缺失。
+License key for VMware Fusion %{value1}@:	VMware Fusion %{value1}@ 的许可证密钥：
+License key for VMware Fusion {version}:	VMware Fusion {version} 的许可证密钥：
+Licensing…	许可证…
+Light	浅色
+Limits:	限制：
+Linked Clones of this Virtual Machine	此虚拟机的链接克隆
+Linked Clones:	链接克隆：
+List	列表
+Loading...	正在载入…
+Local Network via Ethernet	通过以太网的本地网络
+Logging Into Your PC and Gathering Information	登录 PC 并收集信息
+Looking for Boot Camp partitions...	正在查找 Boot Camp 分区…
+Looking for recovery partitions...	正在查找恢复分区…
+Looking for your PC	正在查找您的 PC
+MAC Address:	MAC 地址：
+MEMORY	内存
+MTU:	MTU：
+Mac Host Shortcuts	Mac 主机快捷键
+Mac Host Shortcuts:	Mac 主机快捷键：
+Mac Shortcut	Mac 快捷键
+Mac shortcut used more than once	Mac 快捷键被多次使用
+Make Default Profile	设为默认配置
+Make a separate copy of the virtual disk	制作虚拟磁盘的单独副本
+Make your home folder accessible to the virtual machine	允许虚拟机访问您的个人文件夹
+Map certain key combinations on your Mac keyboard to keys on your virtual machine. To add a new mapping, click the '+' button. Double-click a shortcut to edit.	将 Mac 键盘上的某些组合键映射到虚拟机按键。点按“+”按钮添加新映射，双击快捷键进行编辑。
+Match the default printer on the Mac	匹配 Mac 上的默认打印机
+Maximum number of snapshots to keep	保留的快照最大数量
+Maximum number of snapshots to keep:	保留的快照最大数量：
+Memory	内存
+Memory: %{value1}@	内存：%{value1}@
+Memory: %{value1}@ / %{value2}@	内存：%{value1}@ / %{value2}@
+Menu	菜单
+Migrate Your PC…	迁移您的 PC…
+Minimize	最小化
+Mirrored Folders	镜像文件夹
+More Isolated	更隔离
+More Seamless	更无缝
+Mouse Button	鼠标按键
+Mouse Shortcut	鼠标快捷键
+Mouse Shortcuts	鼠标快捷键
+Mouse shortcut used by another button	鼠标快捷键已被其他按键使用
+Move the selected item to the Trash	将所选项目移到废纸篓
+Movies	影片
+Multiline Label	多行标签
+Music	音乐
+NVMe	NVMe
+Name	名称
+Name:	名称：
+Network Simulation Settings	网络模拟设置
+Never	从不
+Never optimize mouse for games	从不针对游戏优化鼠标
+New Boot Camp…	新建 Boot Camp…
+New Paschal Ovum VM	新建 Paschal Ovum 虚拟机
+New virtual machines cannot be created on \"%{value1}@\"	无法在“%{value1}@”上创建新虚拟机
+New virtual machines cannot be created on \"%{value1}@\".	无法在“%{value1}@”上创建新虚拟机。
+New…	新建…
+Non-Retina displays can use normal resolution without scaling, or high resolution scaled to match the content size of the Retina display.	非 Retina 显示器可使用不缩放的普通分辨率，或缩放至与 Retina 显示器内容尺寸相匹配的高分辨率。
+None	无
+Notes	备注
+OK	好
+OS	操作系统
+On	开
+Only the files needed to support a virtual TPM will be \nencrypted (.nvram, .vmss, .vmem, .vmx, .vmsn).	仅加密支持虚拟 TPM 所需的文件 \n（.nvram、.vmss、.vmem、.vmx、.vmsn）。
+Only the files needed to support a virtual TPM will be encrypted (.nvram, .vmss, \n.vmem, .vmx, .vmsn).	仅加密支持虚拟 TPM 所需的文件（.nvram、.vmss、\n.vmem、.vmx、.vmsn）。
+Open	打开
+Open Config File in Editor	在“编辑器”中打开“配置文件”
+Open Latest Log File	打开最新日志文件
+Open Recent	打开最近使用的文件
+Open System Preferences > Security & Privacy	打开“系统设置”>“隐私与安全性”
+Open and Run…	打开并运行…
+Open in Guest	在客户机中打开
+Open in Guest…	在客户机中打开…
+Open the Settings window	打开“设置”窗口
+Open the Snapshots window	打开“快照”窗口
+Open…	打开…
+Option	Option 键
+Option:	选项：
+Other	其他
+Other FreeBSD	其他 FreeBSD
+Other Linux	其他 Linux
+Other Linux 2.4.x kernel	其他 Linux 2.4.x 内核
+Other Linux 2.6.x kernel	其他 Linux 2.6.x 内核
+Other MS-DOS	其他 MS-DOS
+Other Solaris	其他 Solaris
+Outgoing Transition	传出转换
+Output Device:	输出设备：
+Packet Loss (%):	丢包率（%）：
+Password	密码
+Password:	密码：
+Passwords do not match	密码不匹配
+Paste	粘贴
+Permission issues with VMware Fusion's helper virtual machine.	VMware Fusion 辅助虚拟机存在权限问题。
+Permissions	权限
+Pictures	图片
+Please read and agree to these Terms & Conditions in order to use VMware Fusion %{value1}@.	请阅读并同意这些条款与条件，以使用 VMware Fusion %{value1}@。
+Please read and agree to these Terms & Conditions in order to use VMware Fusion {version}.	请阅读并同意这些条款与条件，以使用 VMware Fusion {version}。
+Please wait while your PC is migrated. This may take a while.	正在迁移您的 PC，请稍候，可能需要一些时间。
+Port Forwarding	端口转发
+Power	电源
+Power On To Firmware	开机进入固件
+Power off the virtual machine	关闭虚拟机电源
+Pre-allocate disk space	预分配磁盘空间
+Prefer External GPU	优先使用外置 GPU
+Preferences…	偏好设置…
+Preferred:	首选：
+Preparing migration...	正在准备迁移…
+Preparing...	正在准备…
+Problem creating configuration file.	创建配置文件时出现问题。
+Problem when setting up the helper virtual machine.	设置辅助虚拟机时出现问题。
+Processing Disk...	正在处理磁盘…
+Profiles	配置
+Protocols:	协议：
+Provide addresses on this network via DHCP	通过 DHCP 为此网络提供地址
+Quick	快速
+Quit	退出
+Quit VMware Fusion	退出 VMware Fusion
+Read & Write	读与写
+Read Only	只读
+Read only	只读
+Read/Write	读/写
+Reboot	重新启动
+Recent items:	最近使用的项目：
+Reclaimable	可回收
+Recommended for IT professionals, developers and business users.	推荐给 IT 专业人员、开发人员和商业用户。
+Recommended for home users.	推荐给家庭用户。
+Redo	重做
+Referenced Network Files	引用的网络文件
+Refresh	刷新
+Refresh disk space	刷新磁盘空间
+Reinstall VMware Fusion and try again.	重新安装 VMware Fusion 后重试。
+Remember password in the macOS Keychain	在 macOS 钥匙串中记住密码
+Remind Me Later	稍后提醒我
+Remove	移除
+Remove Camera	移除摄像头
+Remove Network Adapter	移除网络适配器
+Remove Printer Port	移除打印机端口
+Remove Sound Card	移除声卡
+Remove a shared folder	移除共享文件夹
+Remove keyboard and mouse profiles	移除键盘和鼠标配置
+Remove the selected scan path	移除所选扫描路径
+Rename	重新命名
+Rename Profile	重新命名配置
+Replace	替换
+Require authentication to enter promiscuous mode	进入混杂模式需要身份验证
+Resize Virtual Machine	调整虚拟机大小
+Resize Virtual Machine to Fit	调整虚拟机大小以适配
+Resize the virtual machine and the window	调整虚拟机和窗口大小
+Resize the virtual machine to fit the screen	调整虚拟机大小以适配屏幕
+Restart to firmware...	重新启动进入固件…
+Restart...	重新启动…
+Restore	恢复
+Restore Defaults	恢复默认设置
+Restore to Snapshot…	恢复到快照…
+Restore your virtual machine to the state of the selected snapshot.	将虚拟机恢复到所选快照的状态。
+Revert	还原
+Right Command Key	右 Command 键
+Router via Wireless	通过无线路由器
+SATA	SATA
+SCSI	SCSI
+SUSE Linux	SUSE Linux
+Save	存储
+Save the exact state of your virtual machine, so you can restore it later.	保存虚拟机的当前完整状态，以便日后恢复。
+Scaled high resolution:	缩放高分辨率：
+Scan	扫描
+Scan Paths	扫描路径
+Scan for Virtual Machines…	扫描虚拟机…
+Search	搜索
+Search Results	搜索结果
+Select All	全选
+Select a destination location:	选择目标位置：
+Select a destination server:	选择目标服务器：
+Select a host and datastore:	选择主机和数据存储：
+Select an item to add to the applications menu.	选择要添加到“应用程序”菜单的项目。
+Select the Installation Method	选择安装方法
+Select the device you want to use to start up your virtual machine:	选择用于启动虚拟机的设备：
+Select the operating system for this virtual machine:	选择此虚拟机的操作系统：
+Send Key	发送按键
+Sending passcode to your PC	正在向您的 PC 发送密码
+Server	服务器
+Services	服务
+Set	设置
+Set the maximum amount of the virtual machine's memory allocation that can be used for graphics. The virtual machine may use less than this value.	设置可用于图形显示的虚拟机内存分配上限。虚拟机实际使用量可能低于此值。
+Setting	设置
+Settings	设置
+Settings…	设置…
+Share Mac Printers with Windows	与 Windows 共享 Mac 打印机
+Share this virtual disk with the virtual machine that created it	与创建此虚拟磁盘的虚拟机共享它
+Share this virtual machine with other users on this Mac	与此 Mac 上的其他用户共享此虚拟机
+Shared graphics memory:	共享显存：
+Shift	Shift 键
+Shortcut	快捷键
+Shortcut to trigger this virtual machine:	触发此虚拟机的快捷键：
+Shortcuts:	快捷键：
+Show All	显示全部
+Show Config File in Finder	在“访达”中显示配置文件
+Show Windows	显示窗口
+Show in Finder	在“访达”中显示
+Show items as a list	以列表显示项目
+Show items as icons	以图标显示项目
+Show items as icons or a list	以图标或列表显示项目
+Shut Down	关机
+Shut down the virtual machine and try again.	关闭虚拟机后重试。
+Single Window	单窗口
+Single Window:	单窗口：
+Size:	大小：
+Slowest\nRequires wireless router	最慢\n需要无线路由器
+Snapshot:	快照：
+Snapshots	快照
+Snapshots…	快照…
+Some features will be limited when sharing a virtual machine.\nSharing is only available when the virtual machine is saved in a shared folder.	共享虚拟机时，某些功能将受限。\n仅当虚拟机保存在共享文件夹中时才可共享。
+Sound Card	声卡
+Space Available	可用空间
+Space Available:	可用空间：
+Space Needed:	所需空间：
+Space Required	所需空间
+Space available: 	可用空间：
+Space available: %{value1}@	可用空间：%{value1}@
+Space needed for copy: 	拷贝所需空间：
+Space needed for copy: %{value1}@	拷贝所需空间：%{value1}@
+Specify the boot firmware:	指定启动固件：
+Split into multiple files	拆分为多个文件
+Splitting a disk makes it easier to move your virtual machine to an external storage drive.	拆分磁盘后更便于将虚拟机移至外置存储驱动器。
+Start Up	开机
+Start automatically when VMware Fusion launches	启动 VMware Fusion 时自动开机
+State	状态
+State:	状态：
+Status	状态
+Stop	停止
+Stretch the virtual machine in the screen	在屏幕中拉伸虚拟机
+Stretch the virtual machine in the window	在窗口中拉伸虚拟机
+Subnet IP:	子网 IP：
+Subnet Mask:	子网掩码：
+Suspend the virtual machine	挂起虚拟机
+System Configuration	系统配置
+System Default	系统默认
+System Preferences...	系统设置…
+System Preferences…	系统设置…
+TCP	TCP
+Take	拍摄
+Take Snapshot	拍摄快照
+Take an AutoProtect snapshot every:	自动保护快照拍摄间隔：
+Take this disk away from the virtual machine currently using it	从当前使用此磁盘的虚拟机中移除该磁盘
+Text Cell	文本单元格
+The assistant helps you migrate your existing Windows computer to run as a virtual machine on this Mac. This will transfer the following from your PC:	此助理可帮助您将现有的 Windows 电脑迁移为这台 Mac 上的虚拟机，并将以下内容从 PC 传输过来：
+The configuration file is corrupt or unreadable.	配置文件已损坏或无法读取。
+The new virtual machine has been created but you may need to install additional drivers.	新虚拟机已创建，但您可能需要安装其他驱动程序。
+The new virtual machine has been created, although the guest operating system is not supported.	新虚拟机已创建，但客户机操作系统不受支持。
+The virtual machine appears as an additional computer on the physical Ethernet network \"%{value1}@\".	此虚拟机将作为一台额外的计算机出现在物理以太网“%{value1}@”上。
+The virtual machine appears as an additional computer on the physical network connection \"%{value1}@\".	此虚拟机将作为一台额外的计算机出现在物理网络连接“%{value1}@”上。
+The virtual machine can	虚拟机可以
+The virtual machine file cannot be replaced because it is in use.	虚拟机文件正在使用中，无法替换。
+The virtual machine is not encrypted.	此虚拟机未加密。
+The virtual machine is running or paused.	虚拟机正在运行或已暂停。
+The virtual machine is suspended.	虚拟机已挂起。
+The virtual machine might not have shut down cleanly.	虚拟机可能未正常关机。
+The virtual machine uses Boot Camp.	此虚拟机使用 Boot Camp。
+The virtual machine uses a custom network connection.	此虚拟机使用自定义网络连接。
+The virtual machine using this configuration will use a custom network connection.	使用此配置的虚拟机将使用自定义网络连接。
+The virtual machine will start up from 	虚拟机将从以下设备启动：
+The virtual machine will start up from %{value1}@.	虚拟机将从 %{value1}@ 启动。
+The virtual machine will start up from the default startup device specified in the virtual firmware.	虚拟机将从虚拟固件中指定的默认启动设备启动。
+This can break other virtual machines that are using the virtual hard disk.	这可能会导致使用同一虚拟硬盘的其他虚拟机无法正常工作。
+This disk does not have sufficient space to import this virtual machine.	此磁盘空间不足，无法导入此虚拟机。
+This is an AutoProtect snapshot that will be saved per your AutoProtect settings. To prevent this snapshot from eventually being deleted, click Keep Snapshot.	这是将按自动保护设置保存的自动保护快照。要防止此快照最终被删除，请点按“保留快照”。
+This may take a few minutes. This will only happen once. 	这可能需要几分钟，且只会执行一次。
+This might cause a conflict if it is being used by another virtual machine.	如果其他虚拟机正在使用它，可能会引起冲突。
+This network adapter is configured to use:	此网络适配器配置为使用：
+This package references network files. Accessing network files may expose security information to untrusted servers, or potentially harm your computer.	此包引用了网络文件。访问网络文件可能会将安全信息暴露给不受信任的服务器，或可能对您的计算机造成损害。
+This virtual machine can not be imported in Hybrid Shutdown state.	处于混合关机状态的虚拟机无法导入。
+This virtual machine has an Undo disk with unsaved changes that will not be imported. To preserve any unsaved changes, press Cancel, go back to Virtual PC and save the changes. Press Import Anyway to import the virtual machine and discard the unsaved changes.	此虚拟机包含带有未保存更改的撤销磁盘，这些更改不会被导入。要保留未保存的更改，请点按“取消”，返回 Virtual PC 保存更改；点按“仍然导入”将导入虚拟机并放弃未保存的更改。
+This virtual machine is encrypted.	此虚拟机已加密。
+This volume has insufficient disk space to import this virtual machine.	此宗卷空间不足，无法导入此虚拟机。
+Title	标题
+To change the default virtual machine settings, click Customize Settings. To run the virtual machine now, click Finish.	要更改默认虚拟机设置，请点按“自定设置”；要立即运行虚拟机，请点按“完成”。
+To migrate your PC, both your Mac and PC must be on the same network and stay powered on during the migration.	要迁移 PC，Mac 和 PC 必须在同一网络中，并在迁移过程中保持开机。
+To safely put a virtual machine to sleep when closing its window, choose "Suspend".  To shut down a virtual machine when closing its window, choose "Power off".	要在关闭窗口时让虚拟机安全进入睡眠，请选择“挂起”；要在关闭窗口时关闭虚拟机电源，请选择“关机”。
+To use Easy Install, choose the first disc of the set	要使用简易安装，请选择该套光盘中的第一张
+To:	收件人：
+Total Size:	总大小：
+Try VMware Fusion {version}	试用 VMware Fusion {version}
+Try VMware Fusion {version} Professional	试用 VMware Fusion {version} 专业版
+Try again on a disk with more available space.	请在可用空间更大的磁盘上重试。
+Try again, and be sure to enter the credentials of an Administrator account. If the problem persists, reinstall VMware Fusion.	请重试，并确保输入管理员账户的凭据。如果问题仍然存在，请重新安装 VMware Fusion。
+Turn off encryption in the Parallels virtual machine before proceeding.	请先关闭 Parallels 虚拟机中的加密，然后再继续。
+Type	类型
+Type:	类型：
+UDP	UDP
+UEFI	UEFI
+UEFI Secure Boot	UEFI 安全启动
+Ubuntu Linux	Ubuntu Linux
+Undo	撤销
+Unknown	未知
+Unknown error.	未知错误。
+Unsaved hard disk changes detected.	检测到未保存的硬盘更改。
+Unsupported guest.	不受支持客户机。
+Updates:	更新：
+Upload	上传
+Upload Virtual Machine	上传虚拟机
+Upload to Server…	上传到服务器…
+Use All Displays in Full Screen	全屏幕时使用所有显示器
+Use Easy Install	使用简易安装
+Use Fusion Display Preferences	使用 Fusion 显示器偏好设置
+Use Hardware Version:	使用硬件版本：
+Use High Performance Graphics for 3D Applications Only	仅对 3D 应用程序使用高性能图形
+Use IP Address	使用 IP 地址
+Use Passcode	使用密码
+Use VMware Fusion to create a Boot Camp virtual machine.	使用 VMware Fusion 创建 Boot Camp 虚拟机。
+Use an existing virtual disk	使用现有虚拟磁盘
+Use another disc or disc image...	使用其他光盘或光盘映像…
+Use full resolution for Retina display	对 Retina 显示器使用完整分辨率
+User Name:	用户名：
+User name:	用户名：
+VM IP Address	虚拟机 IP 地址
+VMDK Maximum Size	VMDK 最大大小
+VMware Fusion	VMware Fusion
+VMware Fusion Help	VMware Fusion 帮助
+VMware Fusion requires the users approval to allow the kernel extensions to run on the current macOS.	VMware Fusion 需要用户授权，才能在当前 macOS 上运行内核扩展。
+VMware Fusion will copy the contents of your Boot Camp volume into a new virtual machine.	VMware Fusion 会将 Boot Camp 宗卷的内容拷贝到新虚拟机中。
+VMware Fusion will create a virtual machine that uses your Boot Camp volume directly.	VMware Fusion 将创建一台直接使用 Boot Camp 宗卷的虚拟机。
+VMware Fusion will not share your Mac’s documents and applications with Windows. To copy files between your Mac and Windows, use drag and drop.	VMware Fusion 不会与 Windows 共享 Mac 的文稿和应用程序。要在 Mac 与 Windows 之间拷贝文件，请使用拖放。
+VMware Fusion will share your Mac’s documents and applications with Windows. Files on your Mac that Windows supports will open in Windows. Windows can modify your Mac’s documents, so install and regularly update Windows antivirus software.	VMware Fusion 将与 Windows 共享 Mac 的文稿和应用程序。Mac 上 Windows 支持的文件将在 Windows 中打开。Windows 可以修改 Mac 的文稿，因此请安装并定期更新 Windows 防病毒软件。
+VMware Importer is unable to prepare your virtual machine to run under VMware Fusion.	VMware 导入程序无法准备此虚拟机以在 VMware Fusion 下运行。
+VMware Preferences	VMware 偏好设置
+VMware Tools need to be downloaded for this guest operating system. You can choose to continue without doing this, but Tools will not be automatically installed.	需要为此客户机操作系统下载 VMware Tools。您可以选择不下载直接继续，但 Tools 不会自动安装。
+Valid MAC addresses are between 00:50:56:00 and 00:50:56:3F	有效的 MAC 地址范围为 00:50:56:00 至 00:50:56:3F
+Validating IP Address	正在验证 IP 地址
+Value	值
+Verify	验证
+Verify that you have registered your copy of VMware Fusion and try again.	请确认已注册您的 VMware Fusion 副本，然后重试。
+Video Tutorials	视频教程
+View	视图
+Virtual Machine	虚拟机
+Virtual Machine Library	虚拟机库
+Virtual Machine Name:	虚拟机名称：
+Virtual Machine Resolution	虚拟机分辨率
+Virtual Machine Shortcut	虚拟机快捷键
+Virtual Machine Summary	虚拟机摘要
+Virtual Machines View	虚拟机视图
+Virtual Network	虚拟网络
+Virtual PC disk files must have write permission. Change the file permissions and try again.	Virtual PC 磁盘文件必须具有写入权限。请更改文件权限后重试。
+Virtual hard disk header information is corrupt.	虚拟硬盘头信息已损坏。
+Virtual hard disk is corrupt.	虚拟硬盘已损坏。
+Virtual machine IP address:	虚拟机 IP 地址：
+Virtual machine port:	虚拟机端口：
+Virtual machines cannot be imported while Parallels is running.	Parallels 运行时无法导入虚拟机。
+Virtual machines cannot be uploaded to \"%{value1}@\".	无法将虚拟机上传到“%{value1}@”。
+Virtual machines cannot be uploaded to the selected host.	无法将虚拟机上传到所选主机。
+Visit VMware kwnowledge base article 80467	请访问 VMware 知识库文章 80467
+Wait until you see a four-digit passcode on your PC screen, then enter it here and click Continue.	等待 PC 屏幕上出现四位密码，然后在此输入并点按“继续”。
+Warning text *** DO NOT LOCALIZE ***	Warning text *** DO NOT LOCALIZE ***
+Welcome	欢迎
+Welcome to VMware Fusion!	欢迎使用 VMware Fusion！
+When closing a virtual machine:	关闭虚拟机时：
+When in Single Window mode or Full Screen mode, allow global keyboard shortcuts to be sent to the Mac host instead of your virtual machine. You can change the shortcut in System Preferences.	在单窗口模式或全屏幕模式下，允许将全局键盘快捷键发送给 Mac 主机而不是虚拟机。可在“系统设置”中更改快捷键。
+When selected, you will be asked for confirmation before closing a virtual machine or quitting.	选中后，关闭虚拟机或退出前将要求确认。
+When selected, you will be notified when a new version of the software is available for download.	选中后，有可下载的新版本软件时将通知您。
+Window	窗口
+Windows	窗口
+Windows Product Key:	Windows 产品密钥：
+Xandros Linux	Xandros Linux
+You can install the software by downloading it from the VMware website. From your PC, visit the following website:	您可以从 VMware 网站下载并安装该软件。请在 PC 上访问以下网站：
+You do not have enough disk space to save the migrated PC on the currently selected volume. Click "Choose…" and save the migrated PC to a different volume.	当前所选宗卷的磁盘空间不足，无法保存迁移后的 PC。请点按“选取…”，将迁移后的 PC 保存到其他宗卷。
+You may choose to restrict which command key is sent to your virtual machine, leaving the other one available for the Mac host.	您可以选择限制发送给虚拟机的 Command 键，将另一个留给 Mac 主机使用。
+Your Mac and PC must be on the same network and stay powered on during the migration.	迁移期间，Mac 和 PC 必须位于同一网络并保持开机。
+Your VMware Fusion Subscription includes production support. As long as you have active subscription, you are entitled to receive support from VMware. To know more about product support, please contact support by clicking "Go to Support" button below.	您的 VMware Fusion 订阅包含生产支持。只要订阅有效，您就有权获得 VMware 的支持。要了解有关产品支持的更多信息，请点按下方“前往支持”按钮联系支持人员。
+Your migrated PC will be saved as a virtual machine at the following location:	迁移后的 PC 将作为虚拟机保存在以下位置：
+Your trial period has ended.	试用期已结束。
+Zoom	缩放
+[%{value1}@]	[%{value1}@]
+as Icons	以图标显示
+as List	以列表显示
+available on current disk	当前磁盘上可用
+in current	当前使用中
+needed for import	导入所需
+subscription	订阅
+• All Applications\n• All Computer Settings\n• All Documents	• 所有应用程序\n• 所有电脑设置\n• 所有文稿
+Click on \"+\" to configure default applications	点按“+”以配置默认应用程序
+For a Windows 10 PC, the \"SMB 1.0/CIFS Client\" checkbox in \"Turn Windows features on or off\" must be checked.	对于 Windows 10 PC，必须勾选“启用或关闭 Windows 功能”中的“SMB 1.0/CIFS 客户端”。
+To safely put a virtual machine to sleep when closing its window, choose \"Suspend\".  To shut down a virtual machine when closing its window, choose \"Power off\".	要在关闭窗口时让虚拟机安全进入睡眠，请选择“挂起”；要在关闭窗口时关闭虚拟机电源，请选择“关机”。
+You do not have enough disk space to save the migrated PC on the currently selected volume. Click \"Choose…\" and save the migrated PC to a different volume.	当前所选宗卷的磁盘空间不足，无法保存迁移后的 PC。请点按“选取…”，将迁移后的 PC 保存到其他宗卷。
+Your VMware Fusion Subscription includes production support. As long as you have active subscription, you are entitled to receive support from VMware. To know more about product support, please contact support by clicking \"Go to Support\" button below.	您的 VMware Fusion 订阅包含生产支持。只要订阅有效，您就有权获得 VMware 的支持。要了解有关产品支持的更多信息，请点按下方“前往支持”按钮联系支持人员。
+Windows can directly access documents and files on your Mac in the following locations:	Windows 可在以下位置直接访问 Mac 上的文稿和文件：

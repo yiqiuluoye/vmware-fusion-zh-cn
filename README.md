@@ -1,15 +1,18 @@
 # vmware-fusion-zh-cn
 
-**VMware Fusion 26H1 简体中文补全补丁** · Chinese (zh-CN) localization patch for VMware Fusion on macOS
+**VMware Fusion 26H1 / 26H2 简体中文补全补丁** · Chinese (zh-CN) localization patch for VMware Fusion on macOS
 
 VMware Fusion 官方只提供 English / French / Japanese / Spanish 四种语言的完整本地化，
-简体中文（`zh-Hans`）只有半套——`zh-Hans.lproj` 里 104 张字符串表缺了 16 张；至于代码里的文案，
+简体中文（`zh-Hans`）只有半套——26H1 的 `zh-Hans.lproj` 里 104 张字符串表缺了 16 张；
+26H2 起官方连整个 `zh-Hans.lproj` 都删掉了（104 张全缺）。至于代码里的文案，
 `Contents/Library/messages/` 下根本没有 `zh-Hans` 目录（只有 es / fr / ja）。
 
 本项目就是给 macOS 版 Fusion 做**汉化 / 中文化**的：补齐这些字符串表，并新建整套
 中文消息目录。装完之后界面基本全中文，不再需要任何第三方「中文语言包」。
+26H2 缺失的 83 张表由 `extra/extra_zh.tsv` 在安装时按本机 `English.lproj` 动态生成，
+不入库厂商英文原文，也不会因版本升级造成键名错位或空白。
 
-- 适用版本：VMware Fusion Pro 26H1（26.0.0，build 25388279），macOS 27.x
+- 适用版本：VMware Fusion Pro 26H1（26.0.0，build 25388279）与 26H2（26.5.0，build 25993742）
 - 不修改任何可执行代码，只替换语言资源
 - 无需重新签名，因此 hypervisor / device-access / 钥匙串权限原样保留
 
@@ -90,7 +93,7 @@ python3 fzp.py doctor     # 环境体检：版本、架构、写入权限一次�
 
 | 检查 | 不通过时 |
 |---|---|
-| 版本为 26H1（26.0.0 / build 25388279） | 提示词条可能错位，需 `--force` 才继续 |
+| 版本为 26H1（26.0.0 / 25388279）或 26H2（26.5.0 / 25993742） | 其他版本提示词条可能错位，需 `--force` 才继续 |
 | 主机是否 arm64（本项目实测环境） | 非 arm64 主机 → 拒绝，需 `--force`；Intel 未经验证 |
 | 能写入 `/Applications`（macOS 14+ 的「App 管理」权限）| 给出授权路径与重开终端的提示 |
 
@@ -103,8 +106,8 @@ python3 fzp.py doctor     # 环境体检：版本、架构、写入权限一次�
 
 | 项目 | 值 |
 |---|---|
-| Fusion | 26H1，26.0.0，build 25388279（universal，含 x86_64 + arm64 切片）|
-| 主机 | Apple Silicon（M5），macOS 27.2 |
+| Fusion | 26H1，26.0.0，build 25388279（universal，含 x86_64 + arm64 切片）；26H2，26.5.0，build 25993742 由社区贡献者在 macOS 15.6.1 / Apple Silicon 上验证 |
+| 主机 | Apple Silicon（M5），macOS 27.2；26H2 另验证于 Apple Silicon / macOS 15.6.1 |
 
 **Intel Mac 未验证。** 补丁只替换语言资源、不修改任何可执行代码，理论上与架构无关，
 但被修改的 nib 存在两种编译变体（`keyedobjects.nib` 与 NIBArchive 的
