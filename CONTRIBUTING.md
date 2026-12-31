@@ -29,6 +29,10 @@ msg.fusion.settings.general.name = "通用"
 尚未翻译的键名清单见 [docs/remaining-keys.txt](docs/remaining-keys.txt)（只列键名，
 英文原文请在你本机 app 里自行查阅，仓库不入库厂商文本）。
 
+26H2 起官方删除了整个 `zh-Hans.lproj`。补齐 `.strings` 表时，请把译文按行追加到
+**`extra/extra_zh.tsv`**（`英文原文<TAB>简体中文`），不要入库生成的 `.strings` 表：
+安装脚本会从目标 app 的 `English.lproj` 读取键名，只替换命中词典的条目，其余保留原文。
+
 提交前：
 
 ```bash

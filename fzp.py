@@ -42,13 +42,19 @@ DEFAULT_APP = "/Applications/VMware Fusion.app"
 SIG_FILE = os.path.join(HERE, "signature.txt")
 MANIFEST_NAME = ".fzp-manifest.json"
 # 已验证的宿主产品版本；其他版本会要求 --force
-SUPPORTED = {"26.0.0": {"name": "26H1", "builds": {"25388279"}}}
+# 26H2 官方删掉了整个 zh-Hans.lproj，缺失的表由 extra/extra_zh.tsv 在安装时动态补齐
+SUPPORTED = {
+    "26.0.0": {"name": "26H1", "builds": {"25388279"}},
+    "26.5.0": {"name": "26H2", "builds": {"25993742"}},
+}
 TESTED_ARCH = "arm64"          # 本项目在 Apple Silicon 上验证
 TESTED_MACOS = (27, "27.x")    # 在 macOS 27.2 上验证
 MSG_KEY_ABOUT = "msg.mac.aboutBox.trademarkGeneral"
 OUR_MARKERS = ("fusion-zh-patch", "中文本地化", "中文参考译本")
 REL_LPROJ = os.path.join("Contents", "Resources", "zh-Hans.lproj")
 REL_MSGDIR = os.path.join("Contents", "Library", "messages", "zh-Hans")
+REL_ENLPROJ = os.path.join("Contents", "Resources", "English.lproj")
+EXTRA_DIR = os.path.join(HERE, "extra")
 
 
 # ────────────────────────────── 基础 ──────────────────────────────
@@ -63,7 +69,8 @@ class App:
         self.is_default = os.path.abspath(path) == os.path.abspath(DEFAULT_APP)
 
     def exists(self) -> bool:
-        return os.path.isdir(self.lproj)
+        # 26H2 起官方删除了整个 zh-Hans.lproj，不能再用它判断 app 是否存在
+        return os.path.isfile(os.path.join(self.path, "Contents", "Info.plist"))
 
 
 def say(msg: str = "") -> None:
@@ -163,6 +170,7 @@ def writable(tgt: App) -> tuple[bool, str]:
     """检测能否写入 app（macOS 14+ 受「App 管理」隐私权限控制）。"""
     probe = os.path.join(tgt.lproj, ".fzp-write-test")
     try:
+        os.makedirs(tgt.lproj, exist_ok=True)
         with open(probe, "w") as f:
             f.write("x")
         os.remove(probe)
@@ -187,11 +195,12 @@ def preflight(tgt: App, force: bool = False, advisory: bool = False) -> bool:
     say("  VMware Fusion ：%s（build %s）" % (ver, info["build"]))
     say("  可执行架构     ：%s" % ("、".join(info["archs"]) or "未知"))
     say("  主机           ：%s / macOS %s" % (host["arch"], host["os"]))
-    say("  本补丁适配     ：26H1（26.0.0，build 25388279），验证于 %s / macOS %s"
-        % (TESTED_ARCH, TESTED_MACOS[1]))
+    names = " / ".join(v["name"] for v in SUPPORTED.values())
+    say("  本补丁适配     ：%s，原作者验证于 %s / macOS %s"
+        % (names, TESTED_ARCH, TESTED_MACOS[1]))
 
     if not supported:
-        say("  ⚠ 版本不匹配：本补丁为 26H1 制作，当前为 %s。" % ver)
+        say("  ⚠ 版本不匹配：本补丁制作于 %s，当前为 %s。" % (names, ver))
         say("    词条 key 可能对不上，界面可能出现空白或错位。确认要继续请加 --force。")
         if not force:
             ok = False
@@ -276,7 +285,7 @@ def package_digest() -> str:
 def source_files() -> list[str]:
     """会被写入 app 的源文件（相对仓库根）。"""
     out = []
-    for d in ("zh-Hans", "merge", "v2"):
+    for d in ("zh-Hans", "extra", "merge", "v2"):
         base = os.path.join(HERE, d)
         if not os.path.isdir(base):
             continue
@@ -329,6 +338,58 @@ def detect_leftovers(tgt: App, keep: set[str]) -> list[str]:
     return left
 
 
+# ────────────────────────────── 补充表 ────────────────────────────
+STRINGS_LINE = re.compile(r'^(\s*"[^"]+"\s*=\s*")((?:[^"\\]|\\.)*)(";.*)$')
+
+
+def load_extra_dict() -> dict[str, str]:
+    """读取 extra/*.tsv 译文词典（英文原文 -> 简体中文）。"""
+    d: dict[str, str] = {}
+    if not os.path.isdir(EXTRA_DIR):
+        return d
+    for fn in sorted(os.listdir(EXTRA_DIR)):
+        if not fn.endswith(".tsv"):
+            continue
+        for line in open(os.path.join(EXTRA_DIR, fn), encoding="utf-8-sig"):
+            line = line.rstrip("\r\n")
+            if "\t" not in line:
+                continue
+            k, v = line.split("\t", 1)
+            if k:
+                d[k] = v
+    return d
+
+
+def generate_extra_tables(tgt: App) -> list[tuple[str, str]]:
+    """按目标 app 自带的 English.lproj，补齐仓库整表未覆盖的 .strings。
+
+    26H1 官方自带半套 zh-Hans.lproj（104 张缺 16 张）；26H2 起整个目录被删除
+    （104 张全缺）。不入库厂商英文原文，安装时从本机 app 读取，只替换命中
+    extra/*.tsv 的条目，其余保留原文，避免键名变动导致界面空白或错位。
+    """
+    en_dir = os.path.join(tgt.path, REL_ENLPROJ)
+    if not os.path.isdir(en_dir):
+        return []
+    d = load_extra_dict()
+    if not d:
+        return []
+    zh_src = os.path.join(HERE, "zh-Hans")
+    have = set(f for f in os.listdir(zh_src) if f.endswith(".strings"))
+    missing = sorted(f for f in os.listdir(en_dir)
+                     if f.endswith(".strings") and f not in have)
+    out = []
+    for fn in missing:
+        lines = []
+        for line in open(os.path.join(en_dir, fn), encoding="utf-8", errors="replace"):
+            m = STRINGS_LINE.match(line.rstrip("\r\n"))
+            if m and m.group(2) in d:
+                trans = d[m.group(2)].replace("\\", "\\\\").replace('"', '\\"')
+                line = m.group(1) + trans + m.group(3) + "\n"
+            lines.append(line)
+        out.append((fn, "".join(lines)))
+    return out
+
+
 # ────────────────────────────── 部署 ──────────────────────────────
 def deploy(tgt: App, bak: str, dry: bool = False, has_manifest: bool = False) -> dict:
     """把补丁写入目标 app，返回写入记录。"""
@@ -367,6 +428,14 @@ def deploy(tgt: App, bak: str, dry: bool = False, has_manifest: bool = False) ->
     for f in tables:
         s = os.path.join(src_dir, f)
         put(os.path.join(REL_LPROJ, f), lambda dst, s=s: shutil.copy2(s, dst))
+
+    # 1.5) 官方删掉 zh-Hans.lproj 的版本（如 26H2）：按 English.lproj 动态补齐
+    extra_tables = generate_extra_tables(tgt)
+    if extra_tables:
+        say("==> 补充 .strings 表 %d 张（按本机 app 原文生成）" % len(extra_tables))
+        for fn, body in extra_tables:
+            put(os.path.join(REL_LPROJ, fn),
+                lambda dst, body=body: open(dst, "w", encoding="utf-8").write(body))
 
     # 2) 增量补丁
     say("==> 合并增量补丁")
@@ -519,6 +588,23 @@ def verify(tgt: App | None = None, quiet: bool = False) -> bool:
     if badf:
         ok = False
         say("      ! %s" % ", ".join(badf[:5]))
+
+    if os.path.isdir(EXTRA_DIR):
+        rows = bad_rows = 0
+        for fn in sorted(os.listdir(EXTRA_DIR)):
+            if not fn.endswith(".tsv"):
+                continue
+            for line in open(os.path.join(EXTRA_DIR, fn), encoding="utf-8-sig"):
+                line = line.rstrip("\r\n")
+                if not line:
+                    continue
+                rows += 1
+                if "\t" not in line or not line.split("\t", 1)[1].strip():
+                    bad_rows += 1
+        if not quiet:
+            say("    extra：%d 条译文，格式异常 %d" % (rows, bad_rows))
+        if bad_rows:
+            ok = False
     return ok
 
 
@@ -744,7 +830,7 @@ def cmd_package(argv: list[str] | None = None) -> int:
         include = [
             "fzp.py", "安装.command", "卸载.command",
             "README.md", "NOTICE.md", "LICENSE", "LICENSE.zh-CN.md",
-            "signature.txt", "vmsg", "zh-Hans", "merge", "v2", "legal",
+            "signature.txt", "vmsg", "zh-Hans", "extra", "merge", "v2", "legal",
         ]
         skip_dirs = set()
         suffix = "slim"
